@@ -4,7 +4,6 @@ Node.js is a open source JavaScript environment for easily building fast and sca
 You can install Node.js by following the instructions on [this site](https://nodejs.org/en/). 
 
 If Node.js is installed, make a working directory. Mine is called: "real-time-app". In this directory I added a `package.json` file for my application by running `npm init` in the terminal. I also added a `package-lock.json` file by running `npm install` in the terminal. 
-<br>
 
 ` package.json ` is used for more than dependencies - like defining project properties, description, author & license information, scripts, etc. The ` package-lock.json ` is used to lock dependencies to a specific version number. It records the exact version of each installed package which allows you to re-install them.
 
