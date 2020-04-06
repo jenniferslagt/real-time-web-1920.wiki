@@ -21,6 +21,20 @@ Now you can import this in the main file (server.js) by using this code:
 ` const express = require("express"); `
 
 
+## Add nodemon
+Nodemon is a tool that helps develop node.js based applications by automatically restarting the node application when file changes in the directory are detected. This saves a lot of time. You can install this by running:
+` npm install -g nodemon ` 
+
+<br> or <br>
+
+install it as a development dependency by running: 
+` npm install --save-dev nodemon `
+
+If you run this command your app will be automatically adjusted if the files changes: 
+` nodemon [your node app] `
+
+
 ## Sources 
 * [Node.js](https://nodejs.org/en/)
 * [Installing Express](https://expressjs.com/en/starter/installing.html)
+* [nodemon - npm](https://www.npmjs.com/package/nodemon)
