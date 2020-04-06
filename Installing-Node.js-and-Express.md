@@ -25,12 +25,12 @@ Now you can import this in the main file (server.js) by using this code:
 Nodemon is a tool that helps develop node.js based applications by automatically restarting the node application when file changes in the directory are detected. This saves a lot of time. You can install this by running:
 ` npm install -g nodemon ` 
 
-<br> or <br>
+or
 
 install it as a development dependency by running: 
 ` npm install --save-dev nodemon `
 
-If you run this command your app will be automatically adjusted if the files changes: 
+If you run this command your app will be automatically adjusted if the files changes: <br>
 ` nodemon [your node app] `
 
 
